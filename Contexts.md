@@ -30,3 +30,10 @@ Both the `rs::jsapi::Runtime` and `rs::jsapi::Context` classes implement roughly
   bool Call(const char* name, const FunctionArguments& args, Value& result);
 ```
 The `Evaluate` methods allow you to define objects, arrays, functions, numbers and execute arbitrary JavaScript code. The `Call` methods are used to invoke JavaScript (or even native) functions from C++.
+
+Assuming we have a Runtime defined in our application then we can get a result from JavaScript in C++ by invoking:
+```c++
+  rs::jsapi::Value result(rt);
+  rt.Evaluate("(function(){return 42;})()", result);
+```
+The value in `result` should be 42 once the script has executed.
