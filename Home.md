@@ -4,7 +4,7 @@ Currently `libjsapi` targets SpiderMonkey 31 *only*. Since JSAPI is a bit of a m
 keep things simple by just targeting a single released version. When version 38 is released libjsapi will be
 updated to support that version.
 
-It will help you greatly to understand JSAPI before you use `libjsapi` - but that is not a requirement. If you just want basic JS support in your application then you can probably get through with just knowledge of libjsapi from the documentation here.
+It will help you greatly to understand JSAPI before you use `libjsapi` - but that is not a requirement. If you just want basic JS support in your application then you can probably get through with knowledge from the documentation here.
 
 To use `libjsapi` effectively you will need an understanding of the following JSAPI concepts:
 * Runtimes
