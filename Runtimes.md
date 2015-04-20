@@ -20,7 +20,7 @@ int main() {
   return 0;
 }
 ```
-The libjsapi `Runtime` class handles the library init, allocates a `JSRuntime`, exposes a bunch of useful methods and when you are done it destroys the `JSRuntime` and shuts down SpiderMonkey.
+The libjsapi `Runtime` class handles the library init, allocates a `JSRuntime`, allocates a default `JSContext`,  exposes a bunch of useful methods and when you are done it destroys the context and runtime and shuts down SpiderMonkey.
 
 By adding one more line of code to this example we can start running some JavaScript inside our application:
 ```c++
