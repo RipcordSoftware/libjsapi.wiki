@@ -14,12 +14,15 @@ int main() {
             return true;
         });
 
+    // call the function via JSAPI
     rs::jsapi::FunctionArguments args(rt);
     args.Append(5);
-
     rs::jsapi::Value result(rt);
     rt.Call("square", args, result);
+    std::cout << result.toNumber() << std::endl;
 
+    // call the function from JavaScript and return the result
+    rt.Evaluate("(function(){return square(9);})();", result);
     std::cout << result.toNumber() << std::endl;
 
     return 0;
