@@ -1,0 +1,1 @@
+A context is a scope within a SpiderMonkey runtime.
