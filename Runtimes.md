@@ -4,7 +4,7 @@ In order to run any JavaScript code in SpiderMonkey you need a runtime. If you w
 int main() {
   JS_Init();
   JSRuntime* rt = JS_NewRuntime(8 * 1024 * 1024);
-  // ... your application code goes here
+  // ... a bunch of other JSAPI boilerplate goes here
   JS_DestroyRuntime(rt);
   JS_Shutdown();
   return 0;
@@ -20,3 +20,4 @@ int main() {
   return 0;
 }
 ```
+The libjsapi `Runtime` class handles the library init, allocates a JSRuntime, exposes a bunch of useful methods and when you are done it destroys the JSRuntime and shuts down SpiderMonkey.
