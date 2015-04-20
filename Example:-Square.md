@@ -1,3 +1,4 @@
+The following example defines a function called `square` which just squares the first parameter and returns the result. The function is then invoked via JSAPI and from JavaScript.
 ```c++
 #include <iostream>
 #include "libjsapi.h"
