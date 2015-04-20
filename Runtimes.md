@@ -7,6 +7,16 @@ int main() {
   // ... your application code goes here
   JS_DestroyRuntime(rt);
   JS_Shutdown();
+  return 0;
 }
 ```
-To get to the next step of actually running JavaScript requires quite a bit more heavy lifting, you can view the complete Mozilla example [[here|https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/JSAPI_User_Guide]. In the main JSAPI is implemented as a C style API and doesn't observe C++ idioms like RAII - this makes it difficult to write trouble free code for.
+To get to the next step of actually running JavaScript requires quite a bit more heavy lifting, you can view the complete Mozilla example [[here|https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/JSAPI_User_Guide]. In the main JSAPI is implemented as a C style API and doesn't observe C++ idioms like RAII or even object orientation.
+
+To spin up `libjsapi` the code above becomes:
+```c++
+#include "libjsapi.h"
+int main() {
+  rs::jsapi::Runtime rt;
+  return 0;
+}
+```
