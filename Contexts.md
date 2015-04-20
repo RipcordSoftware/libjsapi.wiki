@@ -36,4 +36,7 @@ Assuming we have a Runtime defined in our application then we can get a result f
   rs::jsapi::Value result(rt);
   rt.Evaluate("(function(){return 42;})()", result);
 ```
-The value in `result` should be 42 once the script has executed.
+The value in `result` should be 42 once the script has executed:
+```c++
+  std::cout << result.toInt32() << std::endl;
+```
