@@ -40,3 +40,11 @@ The value in `result` should be 42 once the script has executed:
 ```c++
   std::cout << result.toInt32() << std::endl;
 ```
+And we can invoke a JavaScript function too:
+```c++
+  rt.Evaluate("var myfunc = function() { return 42; }");
+  rs::jsapi::Value result(rt);
+  rt.Call("myfunc", result);
+  std::cout << result.toInt32() << std::endl;
+```
+This example will yield the value 42 on stdout as before. However since we have defined a named function we can invoke it as many times as it is defined in the context.
