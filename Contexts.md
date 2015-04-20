@@ -47,4 +47,14 @@ And we can invoke a JavaScript function too:
   rt.Call("myfunc", result);
   std::cout << result.toInt32() << std::endl;
 ```
-This example will yield the value 42 on stdout as before. However since we have defined a named function we can invoke it as many times as it is defined in the context.
+This example will yield the value 42 on stdout as before. However since we have defined a named function we can invoke it as many times as we want:
+```c++
+  int total = 0;
+  rt.Evaluate("var myfunc = function() { return 42; }");
+  rs::jsapi::Value result(rt);
+  for (int i = 0; i < 10; ++i) {
+    rt.Call("myfunc", result);
+    total += result.toInt32();
+  }
+  std::cout << result.toInt32() << std::endl;
+```
