@@ -1,0 +1,1 @@
+SpiderMonkey scripts are where you execute your JavaScript code
