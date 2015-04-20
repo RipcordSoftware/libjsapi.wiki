@@ -1,6 +1,7 @@
 The SpiderMonkey type system is fairly easy to use. However since JavaScript is a dynamic language it has a garbage collector to manage object lifetime, this adds an extra layer of complexity.
 
 From a C++ perspective the fundamental JavaScript types are:
+
 * JSObject
 * JSFunction
 * int32
