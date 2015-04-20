@@ -7,7 +7,7 @@ updated to support that version.
 It will help you greatly to understand JSAPI before you use `libjsapi` - but that is not a requirement. If you just want basic JS support in your application then you can probably get through with knowledge from the documentation here.
 
 To use `libjsapi` effectively you will need an understanding of the following JSAPI concepts:
-* Runtimes
+* [[Runtimes|Runtimes]]
 * Contexts
 * Scripts
 * JS::Value, JS::Root&lt;T> and JS::Handle&lt;T>
