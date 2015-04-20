@@ -20,4 +20,12 @@ Fortunately `libjsapi` makes dealing with JavaScript types slightly easier:
 ```c++
   rs::jsapi::Value str(cx, "hello world");
 ```
-The `rs::jsapi::Value` class automatically roots the new string in the scope of the context, and as with RootedString it removes the root once it goes out of scope. The `rs::jsapi::Value` class is a simple wrapper around JS::Value, JS::Handle*, JS::Rooted*, JS::Mutable*.
+The `rs::jsapi::Value` class automatically roots the new string in the scope of the context, and as with RootedString it removes the root once it goes out of scope. 
+
+The `rs::jsapi::Value` class is a simple wrapper around JS::Value, JS::Handle*, JS::Rooted*, JS::Mutable* which means it plays as well with JSAPI function calls as with `libjsapi` itself. For example:
+```c++
+  rs::jsapi::Value num(cx, 42);
+  JS::MutableValueHandle mvh(num);
+  mvh.setNumber(99);
+```
+In this example `JS::MutableHandleValue` changes the value of the `num` variable from 42 to 99. When calling JSAPI functions `rs::jsapi::Value` is implicitly cast to a mutable handle (where appropriate).
