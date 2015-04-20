@@ -23,10 +23,10 @@ If your application has more than one thread then you can create contexts within
 Both the `rs::jsapi::Runtime` and `rs::jsapi::Context` classes implement roughly the same interface for executing JavaScript code:
 
 ```c++    
-    bool Evaluate(const char* script);
-    bool Evaluate(const char* script, Value& result);
-    bool Call(const char* name);
-    bool Call(const char* name, const FunctionArguments& args);
-    bool Call(const char* name, Value& result);
-    bool Call(const char* name, const FunctionArguments& args, Value& result);
+  bool Evaluate(const char* script);
+  bool Evaluate(const char* script, Value& result);
+  bool Call(const char* name);
+  bool Call(const char* name, const FunctionArguments& args);
+  bool Call(const char* name, Value& result);
+  bool Call(const char* name, const FunctionArguments& args, Value& result);
 ```
