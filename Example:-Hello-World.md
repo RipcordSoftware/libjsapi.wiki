@@ -21,8 +21,10 @@ int main() {
     // invoke echo passing a string
     rs::jsapi::FunctionArguments args(rt);
     args.Append("Hello world!!");
-
     rt.Call("echo", args);
+
+    // call the function from JavaScript
+    rt.Evaluate("echo('lorem ipsum...');");
 
     return 0;
 }
