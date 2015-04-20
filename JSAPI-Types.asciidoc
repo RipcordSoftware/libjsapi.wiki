@@ -29,3 +29,12 @@ The `rs::jsapi::Value` class is a simple wrapper around JS::Value, JS::Handle*, 
   mvh.setNumber(99);
 ```
 In this example `JS::MutableHandleValue` changes the value of the `num` variable from 42 to 99. When calling JSAPI functions `rs::jsapi::Value` is implicitly cast to a mutable handle (where appropriate).
+
+The following `rs::jsapi::Value` methods can be used to determine the type of the JavaScript object contained:
+* isNumber
+* isInt32
+* isBoolean
+* isString
+* isObject
+* isNull
+* isUndefined
