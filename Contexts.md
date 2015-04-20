@@ -16,7 +16,7 @@ int main() {
   return 0;
 }
 ```
-The two `myVar` variables are completely separate, defined only within the scope of their own contexts. It is not possible to refer to a variable from a different context within the JavaScript code.
+The two `myVar` variables are completely separate, defined only within the scope of their own contexts. It is not possible to refer to a variable from a different context from JavaScript code.
 
 If your application has more than one thread then you can create contexts within those threads and execute the JavaScript code in a thread-safe manner.
 
