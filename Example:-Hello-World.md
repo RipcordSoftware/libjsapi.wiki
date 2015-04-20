@@ -1,4 +1,4 @@
-This example defines a global function called `echo` which prints the first parameter as a string on stdout.
+This example defines a global function called `echo` which prints the first parameter as a string on stdout. The function is invoked via JSAPI and then from JavaScript.
 ```c++
 #include <iostream>
 #include "libjsapi.h"
