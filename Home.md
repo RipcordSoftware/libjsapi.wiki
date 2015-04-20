@@ -11,4 +11,5 @@ To use `libjsapi` effectively you will need an understanding of the following JS
 * Contexts
 * Scripts
 * JS::Value, JS::Root&lt;T> and JS::Handle&lt;T>
-* Value, Object and DynamicObject
+
+Once you've got a handle on those concepts you will need to understand how to map your new knowledge to `libjsapi`.
