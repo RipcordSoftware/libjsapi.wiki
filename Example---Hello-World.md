@@ -1,3 +1,4 @@
+This example defines a global function called `echo` which prints the first parameter as a string on stdout.
 ```c++
 #include <iostream>
 #include "libjsapi.h"
