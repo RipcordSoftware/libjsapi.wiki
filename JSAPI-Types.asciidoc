@@ -15,3 +15,9 @@ JavaScript type instances are subject to garbage collection. In `libjsapi` type 
   JS::RootedString str(cx, JS_NewStringCopyZ(cx, "hello world"));
 ```
 This declaration creates a new `JSString*` and roots that instance in the context `cx`. When `str` goes out of scope then the root is removed which makes the `JSString*` available for garbage collection.
+
+Fortunately `libjsapi` makes dealing with JavaScript types slightly easier:
+```c++
+  rs::jsapi::Value str(cx, "hello world");
+```
+The `rs::jsapi::Value` class automatically roots the new string in the scope of the context, and as with RootedString it removes the root once it goes out of scope. The `rs::jsapi::Value` class is a simple wrapper around JS::Value, JS::Handle*, JS::Rooted*, JS::Mutable*.
