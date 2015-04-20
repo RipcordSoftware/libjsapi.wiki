@@ -1,9 +1,11 @@
 [[Home|Home]]
 
-[[Runtimes|Runtimes]]
+Gettings Started
 
-[[Contexts|Contexts]]
+  [[Runtimes|Runtimes]]
 
-[[Scripts|Scripts]]
+  [[Contexts|Contexts]]
 
-[[JSAPI Types|JSAPI Types]]
+  [[Scripts|Scripts]]
+
+  [[JSAPI Types|JSAPI Types]]
