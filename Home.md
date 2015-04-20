@@ -13,3 +13,5 @@ To use `libjsapi` effectively you will need an understanding of the following JS
 * JS::Value, JS::Root&lt;T> and JS::Handle&lt;T>
 
 Once you've got a handle on those concepts you will need to understand how to map your new knowledge to `libjsapi`.
+
+You can reference the original SpiderMonkey JSAPI documentation here: https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/JSAPI_reference
