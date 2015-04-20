@@ -1,0 +1,1 @@
+In order to run any JavaScript code in SpiderMonkey you need a runtime.
