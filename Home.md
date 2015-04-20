@@ -10,5 +10,5 @@ To use `libjsapi` effectively you will need an understanding of the following JS
 * Runtimes
 * Contexts
 * Scripts
-* JS::Value, JS::Root<T> and JS::Handle<T>
+* JS::Value, JS::Root&lt;T> and JS::Handle&lt;T>
 * Value, Object and DynamicObject
