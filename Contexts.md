@@ -56,5 +56,5 @@ This example will yield the value 42 on stdout as before. However since we have 
     rt.Call("myfunc", result);
     total += result.toInt32();
   }
-  std::cout << result.toInt32() << std::endl;
+  std::cout << total << std::endl;
 ```
