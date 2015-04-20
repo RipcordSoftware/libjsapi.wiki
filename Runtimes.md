@@ -31,3 +31,4 @@ int main() {
   return 0;
 }
 ```
+This trivial example hides all the JSAPI boilerplate and gives us something we can invoke relatively easily. Underneath the covers `libjsapi` is managing the runtime and default context objects so you don't have to.
