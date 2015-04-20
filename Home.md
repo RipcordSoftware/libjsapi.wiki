@@ -8,9 +8,9 @@ It will help you greatly to understand JSAPI before you use `libjsapi` - but tha
 
 To use `libjsapi` effectively you will need an understanding of the following JSAPI concepts:
 * [[Runtimes|Runtimes]]
-* Contexts
-* Scripts
-* JS::Value, JS::Root&lt;T> and JS::Handle&lt;T>
+* [[Contexts|Contexts]]
+* [[Scripts|Scripts]]
+* [[JS::Value, JS::Root&lt;T> and JS::Handle&lt;T>|JSAPI Types]]
 
 Once you've got a handle on those concepts you will need to understand how to map your new knowledge to `libjsapi`.
 
