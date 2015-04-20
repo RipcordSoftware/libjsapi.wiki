@@ -14,3 +14,4 @@ JavaScript type instances are subject to garbage collection. In `libjsapi` type 
 ```c++
   JS::RootedString str(cx, JS_NewStringCopyZ(cx, "hello world"));
 ```
+This declaration creates a new `JSString*` and roots that instance in the context `cx`. When `str` goes out of scope then the root is removed which makes the `JSString*` available for garbage collection.
