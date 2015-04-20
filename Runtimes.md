@@ -9,3 +9,4 @@ int main() {
   JS_Shutdown();
 }
 ```
+To get to the next step of actually running JavaScript requires quite a bit more heavy lifting, you can view the complete Mozilla example [[here|https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/JSAPI_User_Guide]. In the main JSAPI is implemented as a C style API and doesn't observe C++ idioms like RAII - this makes it difficult to write trouble free code for.
