@@ -11,4 +11,5 @@ Getting Started
 >[[JSAPI Types|JSAPI Types]]
 
 Examples
-> [[Hello World|Example - Hello World]]
+> [[Hello World|Example: Hello World]]
+> [[Square|Example: Square]]
