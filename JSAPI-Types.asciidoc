@@ -10,7 +10,7 @@ From a C++ perspective the fundamental JavaScript types are:
 * null
 * undefined
 
-JavaScript type instances are subject to garbage collection. In `libjsapi` type instances are rooted in the context for the duration of the C++ call. This is achieved by the template type `JS::Rooted*<T>`. In JSAPI this would be implemented as follows:
+JavaScript type instances are subject to garbage collection. In `libjsapi` type instances are rooted in the context for the duration of the C++ call. This is achieved by the template type `JS::Rooted<T>`. In JSAPI this would be implemented as follows:
 ```c++
   JS::RootedString str(cx, JS_NewStringCopyZ(cx, "hello world"));
 ```
