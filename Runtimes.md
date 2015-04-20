@@ -47,6 +47,6 @@ The is one major caveat when using a Runtime (and JSRuntime) in your application
 int main() {
   { rs::jsapi::Runtime rt1; }
   { rs::jsapi::Runtime rt2; }
-  return0;
+  return 0;
 }
 ```
