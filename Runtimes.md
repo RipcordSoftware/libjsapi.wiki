@@ -51,3 +51,12 @@ int main() {
   return 0;
 }
 ```
+However the following is perfectly acceptable:
+```c++
+#include "libjsapi.h"
+int main() {
+  rs::jsapi::Runtime rt1;
+  { rs::jsapi::Runtime rt2; }
+  return 0;
+}
+```
