@@ -40,3 +40,13 @@ With `libjsapi` you will be able to:
 * Expose C++ objects to JavaScript
 * Consume JavaScript objects in C++
 * Create any number of Runtimes and Contexts - simultaneously on multiple threads
+
+The is one major caveat when using a Runtime (and JSRuntime) in your application - YOU CAN ONLY INITIALIZE JSAPI ONCE. The following code will most likely core dump:
+```c++
+#include "libjsapi.h"
+int main() {
+  { rs::jsapi::Runtime rt1; }
+  { rs::jsapi::Runtime rt2; }
+  return0;
+}
+```
