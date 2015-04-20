@@ -1,11 +1,11 @@
 [[Home|Home]]
 
-Gettings Started
+Getting Started
 
-  [[Runtimes|Runtimes]]
+>[[Runtimes|Runtimes]]
 
-  [[Contexts|Contexts]]
+>[[Contexts|Contexts]]
 
-  [[Scripts|Scripts]]
+>[[Scripts|Scripts]]
 
-  [[JSAPI Types|JSAPI Types]]
+>[[JSAPI Types|JSAPI Types]]
