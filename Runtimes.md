@@ -32,3 +32,11 @@ int main() {
 }
 ```
 This trivial example hides all the JSAPI boilerplate and gives us something we can invoke relatively easily. Underneath the covers `libjsapi` is managing the runtime and default context objects so you don't have to.
+
+With `libjsapi` you will be able to:
+* Execute any valid JavaScript
+* Invoke JavaScript methods from C++
+* Expose C++ methods to JavaScript
+* Expose C++ objects to JavaScript
+* Consume JavaScript objects in C++
+* Create any number of Runtimes and Contexts - simultaneously on multiple threads
