@@ -1,1 +1,1 @@
-A context is a scope within a SpiderMonkey runtime.
+A context is a scope within a SpiderMonkey runtime. When you create a `rs::jsapi::Runtime` you automatically get a default context in which to run your JavaScript code. If you don't need to run multiple instances of SpiderMonkey inside your application then you may never need to create a context directly.
