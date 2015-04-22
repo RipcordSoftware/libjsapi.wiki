@@ -54,7 +54,7 @@ Once objects are exposed to JavaScript you must ensure that they are always vali
 
 In long running applications you will most likely need to link the object lifespan to the SpiderMonkey garbage collector. The `Create()` factory function takes a finalizer callback parameter which is invoked when the object has been collected by the JavaScript GC. If the `unordered_map` in the example was instead an `unordered_map*` when we could implement the finalizer callback as a lambda:
 ```c++
-std::unordered_map<std::string, int> data = { /* your data here */ };
+auto data = new std::unordered_map<std::string, int> { /* your data here */ };
 
 rs::jsapi::Object::Create(
   /* ... */
