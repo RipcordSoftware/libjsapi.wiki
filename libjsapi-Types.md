@@ -38,3 +38,5 @@ args.Append(obj);
 // call the JS function passing the new object via the args parameter
 cx.Call("myfunc", args);
 ```
+
+The `getter` and `setter` callbacks are invoked when JS code references the object. The finalizer is invoked when the SpiderMonkey collects the object at the end of its life.
