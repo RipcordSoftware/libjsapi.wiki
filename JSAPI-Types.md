@@ -2,13 +2,13 @@ The SpiderMonkey type system is fairly easy to use. However since JavaScript is 
 
 From a C++ perspective the fundamental JavaScript types are:
 
-* JSObject
-* JSFunction
+* JSObject (which includes arrays)
 * int32
 * double
 * boolean
 * null
 * undefined
+* JSFunction
 
 JavaScript type instances are subject to garbage collection. In `libjsapi` type instances are rooted in the context for the duration of the C++ call. This is achieved by the template type `JS::Rooted<T>`. In JSAPI this would be implemented as follows:
 ```c++
@@ -22,13 +22,13 @@ Fortunately `libjsapi` makes dealing with JavaScript types slightly easier:
 ```
 The `rs::jsapi::Value` class automatically roots the new string in the scope of the context, and as with RootedString it removes the root once it goes out of scope. 
 
-The `rs::jsapi::Value` class is a simple wrapper around JS::Value, JS::Handle*, JS::Rooted*, JS::Mutable* which means it plays as well with JSAPI function calls as with `libjsapi` itself. For example:
+The `rs::jsapi::Value` class is a simple wrapper around JS::RootedValue and JS::RootedObject, which operators for JS::Handle* and JS::Mutable* which means it plays as well with JSAPI function calls as with `libjsapi` itself. For example:
 ```c++
   rs::jsapi::Value num(cx, 42);
   JS::MutableValueHandle mvh(num);
   mvh.setNumber(99);
 ```
-In this example `JS::MutableHandleValue` changes the value of the `num` variable from 42 to 99. When calling JSAPI functions `rs::jsapi::Value` is implicitly cast to a mutable handle or rooted value (where appropriate).
+In this example `JS::MutableHandleValue` changes the value of the `num` variable from 42 to 99. When calling JSAPI functions `rs::jsapi::Value` is implicitly cast to a handle or mutable handle where appropriate.
 
 The following `rs::jsapi::Value` methods can be used to determine the type of the JavaScript object contained:
 
@@ -37,6 +37,7 @@ The following `rs::jsapi::Value` methods can be used to determine the type of th
 * isBoolean
 * isString
 * isObject
+* isArray
 * isNull
 * isUndefined
 
