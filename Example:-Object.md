@@ -36,10 +36,10 @@ int main() {
 }
 ```
 
-If we were to introduce a `std::unordered_map<std::string, int>` into the example then we could rewrite the lambda as:
+If we were to introduce a `std::unordered_map<std::string, int>` called `data` into the scope of `main` in the example then we could rewrite the lambda as:
 ```c++
 [&](const char* name, rs::jsapi::Value& value) {
-    value.set(map[name]);
+    value.set(data[name]);
     return true;
 }
 ```
