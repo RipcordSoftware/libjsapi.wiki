@@ -35,3 +35,11 @@ int main() {
     return 0;
 }
 ```
+
+If we were to introduce a `std::unordered_map<std::string, int>` into the example then we could rewrite the lambda as:
+```c++
+[&](const char* name, rs::jsapi::Value& value) {
+    value.set(map[name]);
+    return true;
+}
+```
