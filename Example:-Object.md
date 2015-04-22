@@ -1,3 +1,4 @@
+rs::jsapi::Object is an implementation of a static object. Object should be used when the fields are known in advance. In this example the object has one field: 'the_answer'.
 ```c++
 #include <iostream>
 #include "libjsapi.h"
