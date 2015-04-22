@@ -1,6 +1,6 @@
 rs::jsapi::Object is an implementation of a static object. Object should be used when the fields are known in advance. In this example the object has one field: 'the_answer'.
 
-The `getter` lambda takes the parameters: `const char* name, Value& value` where `name` is the name of the field being referenced from JavaScript and the `value` parameter should be populated on return.
+The `getter` lambda takes the parameters: `const char* name, Value& value` where `name` is the name of the field being referenced from JavaScript and the `value` parameter takes the return value (the field value). In this example we only have one field so we always return 42.
 ```c++
 #include <iostream>
 #include "libjsapi.h"
