@@ -14,9 +14,11 @@ The callbacks are implemented using `std::function` which means they accept C++ 
 
 The signature of `Object::Create` looks like:
 ```c++
-static bool Create(Context& cx, 
+static bool Create(
+        Context& cx, 
         std::initializer_list<const char*> properties,
-        GetCallback getter, SetCallback setter,
+        GetCallback getter, 
+        SetCallback setter,
         std::initializer_list<Function> functions,
         FinalizeCallback finalizer,
         Value& obj);
