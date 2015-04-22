@@ -39,4 +39,4 @@ args.Append(obj);
 cx.Call("myfunc", args);
 ```
 
-The `getter` and `setter` callbacks are invoked when JS code references the object. The finalizer is invoked when the SpiderMonkey collects the object at the end of its life.
+The `getter` and `setter` callbacks are invoked when JS code references the object. The finalizer is invoked when SpiderMonkey collects the object at the end of its life.
