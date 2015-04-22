@@ -16,3 +16,5 @@ Examples
 > [[Hello World|Example: Hello World]]
 
 > [[Square|Example: Square]]
+
+> [[Object|Example: Object]]
