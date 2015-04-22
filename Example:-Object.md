@@ -38,8 +38,27 @@ The `getter` lambda takes the parameters: `const char* name, Value& value` where
 
 If we were to introduce a `std::unordered_map<std::string, int>` called `data` into the scope of `main` in the example then we could rewrite the lambda as:
 ```c++
-[&](const char* name, rs::jsapi::Value& value) {
-    value.set(data[name]);
-    return true;
+std::unordered_map<std::string, int> data = { /* your data here */ };
+
+rs::jsapi::Object::Create(
+  /* ... */
+  [&](const char* name, rs::jsapi::Value& value) {
+      value.set(data[name]);
+      return true;
+  }
+  /* ... */
+}
+```
+
+Once objects are exposed to JavaScript you must ensure that they are always valid for the lifetime of the object. In the example above the scope of the `main` function controls the lifetime of the SpiderMonkey runtime and default context; when they are destructed by the C++ runtime the JavaScript VM will be closed causing them to be collected.
+
+In long running applications you will most likely need to link the object lifespan to the SpiderMonkey garbage collector. The `Create()` factory function takes a finalizer callback parameter which is invoked when the object has been collected by the JavaScript GC. If the `unordered_map` in the example was instead an `unordered_map*` when we could implement the finalizer callback as a lambda:
+```c++
+std::unordered_map<std::string, int> data = { /* your data here */ };
+
+rs::jsapi::Object::Create(
+  /* ... */
+  [&]() { delete data; }
+  /* ... */
 }
 ```
