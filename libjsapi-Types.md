@@ -23,3 +23,18 @@ static bool Create(
         FinalizeCallback finalizer,
         Value& obj);
 ```
+
+The `rs::jsapi::Value` instance returned from Create can be passed to JSAPI functions or `libjsapi` methods, for example:
+
+```c++
+// create the new object
+rs::jsapi::Value obj(cx);
+rs::jsapi::Object::Create(/* ... */, obj);
+
+// append the new object to an arguments instance
+rs::jsapi::FunctionArguments args(cx);
+args.Append(obj);
+
+// call the JS function passing the new object via the args parameter
+cx.Call("myfunc", args);
+```
