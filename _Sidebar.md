@@ -10,6 +10,8 @@ Getting Started
 
 >[[JSAPI Types|JSAPI Types]]
 
+>[[libjsapi Types|libjsapi Types]]
+
 Examples
 > [[Hello World|Example: Hello World]]
 
