@@ -58,7 +58,7 @@ auto data = new std::unordered_map<std::string, int> { /* your data here */ };
 
 rs::jsapi::Object::Create(
   /* ... */
-  [&]() { delete data; }
+  [&]() { delete data; data = nullptr; }
   /* ... */
 }
 ```
