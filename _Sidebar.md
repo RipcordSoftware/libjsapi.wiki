@@ -18,3 +18,5 @@ Examples
 > [[Square|Example: Square]]
 
 > [[Object|Example: Object]]
+
+> [[DynamicObject|Example: DynamicObject]]
