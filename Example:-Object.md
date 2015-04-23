@@ -50,7 +50,7 @@ rs::jsapi::Object::Create(
 }
 ```
 
-The [DynamicObject|Example: DynamicObject] example uses a map to resolve field values.
+The [[DynamicObject|Example: DynamicObject]] example uses a map to resolve field values.
 
 Once objects are exposed to JavaScript you must ensure that they are always valid for the lifetime of the object. In the example above the scope of the `main` function controls the lifetime of the SpiderMonkey runtime and default context; when they are destructed by the C++ runtime the JavaScript VM will be closed causing them to be collected.
 
