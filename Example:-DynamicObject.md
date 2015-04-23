@@ -52,7 +52,7 @@ int main() {
     rt.Call("myfunc", args, result);
     std::cout << result << std::endl;
 
-    // invoke the function and get the value of the field 'hello'
+    // invoke the function and get the value of the field 'lorem'
     args[1] = rs::jsapi::Value(rt, "lorem");
     rt.Call("myfunc", args, result);
     std::cout << result << std::endl;
