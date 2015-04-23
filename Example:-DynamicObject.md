@@ -70,3 +70,11 @@ int main() {
     return 0;
 }
 ```
+
+Running the example yields the following output on the console:
+```
+world
+ipsum
+bar
+undefined
+```
