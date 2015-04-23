@@ -4,9 +4,9 @@
    alert(msg.text);
 ```
 
-Because the fields are not known in advance `DynamicObject` exposes an `EnumeratorCallback` parameter which you should implement if you expect your JavaScript code to enumerate your objects with a `for (prop in obj)`.
-
 If the `msg` object was a `libjsapi` `DynamicObject` then the reference to the `text` field would be routed to the `GetCallback` supplied in the object Create() call. In the get call you can return any value you like to SpiderMonkey including `undefined`, `null` or the classic "hello world".
+
+Because the fields are not known in advance `DynamicObject` exposes an `EnumeratorCallback` parameter which you should implement if you expect your JavaScript code to enumerate your objects with a `for (prop in obj)`.
 
 The following example should field values being resolved by a `std::unordered_map`, any fields not found return `undefined` as you would expect from a real JavaScript object.
 
