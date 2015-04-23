@@ -80,3 +80,5 @@ ipsum
 bar
 undefined
 ```
+
+Once exposed to JavaScript the lifetime of your `DynamicObject` instance is controlled by the SpiderMonkey garbage collector. See the [[Object|Example: Object#Object&20Lifetime]] example for details on how to implement a finalizer for your objects and arrays.
