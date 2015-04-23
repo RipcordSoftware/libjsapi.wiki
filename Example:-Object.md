@@ -52,6 +52,7 @@ rs::jsapi::Object::Create(
 
 Refer to the [[DynamicObject|Example: DynamicObject]] example to see how to use a map to resolve field values.
 
+## Object Lifetime
 Once objects are exposed to JavaScript you must ensure that they are always valid for the lifetime of the object. In the example above the scope of the `main` function controls the lifetime of the SpiderMonkey runtime and default context; when they are destructed by the C++ runtime the JavaScript VM will be closed causing them to be collected.
 
 In long running applications you will most likely need to link the object lifespan to the SpiderMonkey garbage collector. The `Create()` factory function takes a finalizer callback parameter which is invoked when the object has been collected by the JavaScript GC. If the `unordered_map` in the example was instead an `unordered_map*` when we could implement the finalizer callback as a lambda:
