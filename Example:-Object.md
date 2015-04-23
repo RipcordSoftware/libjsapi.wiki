@@ -55,7 +55,7 @@ Refer to the [[DynamicObject|Example: DynamicObject]] example to see how to use 
 ## Object Lifetime
 Once objects are exposed to JavaScript you must ensure that they are always valid for the lifetime of the object. In the example above the scope of the `main` function controls the lifetime of the SpiderMonkey runtime and default context; when they are destructed by the C++ runtime the JavaScript VM will be closed causing them to be collected.
 
-In long running applications where you used closures you will most likely need to link the object lifespan to the SpiderMonkey garbage collector. The `Create()` factory function takes a finalizer callback parameter which is invoked when the object has been collected by the JavaScript GC. If the `unordered_map` in the example above was instead an `unordered_map*` then we could implement the finalizer callback as a lambda taking care to use a copy closure for `data`:
+In long running applications where you use closures you will most likely need to link the object lifespan to the SpiderMonkey garbage collector. The `Create()` factory function takes a finalizer callback parameter which is invoked when the object has been collected by the JavaScript GC. If the `unordered_map` in the example above was instead an `unordered_map*` then we could implement the finalizer callback as a lambda taking care to use a copy closure for `data`:
 ```c++
 auto data = new std::unordered_map<std::string, int> { /* your data here */ };
 
@@ -65,3 +65,5 @@ rs::jsapi::Object::Create(
   /* ... */
 }
 ```
+
+Alternately the `finalizer` could be used to release a `std::shared_ptr` reference thereby allowing a wrapped C++ object to destruct after SpiderMonkey has finished with it.
