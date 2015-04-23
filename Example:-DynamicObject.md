@@ -8,7 +8,7 @@ If the `msg` object was a `libjsapi` `DynamicObject` then the reference to the `
 
 Because the fields are not known in advance `DynamicObject` exposes an `EnumeratorCallback` parameter which you should implement if you expect your JavaScript code to enumerate your objects with a `for (prop in obj)`.
 
-The following example should field values being resolved by a `std::unordered_map`, any fields not found return `undefined` as you would expect from a real JavaScript object.
+The following example demonstrates field values being resolved by a `std::unordered_map`, any fields not found return `undefined` as you would expect from a real JavaScript object.
 
 ```c++
 #include <iostream>
