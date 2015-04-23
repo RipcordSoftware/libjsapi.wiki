@@ -12,4 +12,6 @@ To use `libjsapi` effectively you will need some understanding of the following 
 * [[Scripts|Scripts]]
 * [[JS::Value, JS::Root&lt;T> and JS::Handle&lt;T>|JSAPI Types]]
 
+You can find code examples in the `examples` source directory, these can be built by executing the `build.sh` script (you must build `libjsapi` first tho).
+
 You can reference the original SpiderMonkey JSAPI documentation here: https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/JSAPI_reference
