@@ -1,10 +1,11 @@
-`libjsapi` introduces three new class types to make dealing with JSAPI a bit easier:
+`libjsapi` introduces four new class types to make dealing with JSAPI a bit easier:
 
+* Value
 * Object
 * DynamicObject
 * DynamicArray
 
-Each of these classes creates a `rs::jsapi::Value` instance via a factory Create() function. The parameters for each of these functions can be broken down into:
+The last three of these classes creates a `rs::jsapi::Value` instance via a factory Create() function. The parameters for each of these functions can be broken down into:
 * getter callbacks
 * setter callbacks
 * enumerator callbacks (for `DynamicObject`)
