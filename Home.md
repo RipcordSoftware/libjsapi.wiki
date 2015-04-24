@@ -11,7 +11,7 @@ To use `libjsapi` effectively you will need some understanding of the following 
 * [[Contexts|Contexts]]
 * [[Scripts|Scripts]]
 * [[JS::Value, JS::Root&lt;T> and JS::Handle&lt;T>|JSAPI Types]]
-* [[rs::jsapi::Value|libjsapi Types]]
+* [[libjsapi Types|libjsapi Types]]
 
 You can find code examples in the `examples` source directory, these can be built by executing the `build.sh` script (you must build `libjsapi` first tho).
 
