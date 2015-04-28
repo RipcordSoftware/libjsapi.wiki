@@ -20,3 +20,5 @@ Examples
 > [[Object|Example: Object]]
 
 > [[DynamicObject|Example: DynamicObject]]
+
+> [[DynamicArray|Example: DynamicArray]]
