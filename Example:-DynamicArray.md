@@ -1,4 +1,4 @@
-In JSAPI arrays are static objects: you must size and populate them in advance. With `libjsapi` we have added the concept of a dynamic array implemented in the `DynamicArray` class.
+`JSAPI` arrays are static objects which have fixed size and must be populated in advance. In `libjsapi` we have added a dynamic array type implemented in the `DynamicArray` class, this class has getter/setter callbacks in addition to a length callback. The values exposed by this type are evaluated as the JavaScript is executed so the array instance does not have to be populated in advance.
 
 The `libjsapi` DynamicArray is **not** really a JS array at all, it is implemented as an object which assumes that access via [ ] is a index and also exposes a `length` read-only property. So the following JS code will work as you expect:
 
