@@ -36,6 +36,7 @@ int main() {
     // on the passed array
     rt.Evaluate("var myfunc=function(arr, n){ return arr[n]; }");
 
+    // create an arguments instance so we can call the JS function
     rs::jsapi::FunctionArguments args(rt);
     args.Append(array);
     args.Append(0);
