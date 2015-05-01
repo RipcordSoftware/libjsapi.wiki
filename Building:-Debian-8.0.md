@@ -18,3 +18,5 @@ git clone https://github.com/RipcordSoftware/libjsapi.git
 cd libjsapi
 make
 ```
+
+The make process will download SpiderMonkey 31, autoconf 2.13 and gtest 1.7. These projects will be built before `libjsapi` and are installed into the `externals/installed` directory under the source root directory.
