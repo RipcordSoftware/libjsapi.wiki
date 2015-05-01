@@ -1,1 +1,1 @@
-<iframe title="YouTube video player" width="480" height="390" src="http://www.youtube.com/watch?v=TheVideoID?autoplay=1" frameborder="0" allowfullscreen>< /iframe>
+<a href="https://www.youtube.com/watch?v=StTqXEQ2l-Y" rel="nofollow" title="Everything Is AWESOME"><img src="http://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg" alt="Everything Is AWESOME"></a>
