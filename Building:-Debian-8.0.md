@@ -26,4 +26,4 @@ To run tests and generated coverage execute:
 make test && ./coverage.sh
 ```
 
-The coverage output will appear in the coverage sub-directory.
+The coverage output will appear in the `coverage` sub-directory.
