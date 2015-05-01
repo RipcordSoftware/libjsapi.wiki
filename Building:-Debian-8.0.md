@@ -1,5 +1,4 @@
 To build on Debian 8.0 you should run the following script:
-
 ```bash
 sudo apt-get install curl
 sudo apt-get install g++ make autoconf git
@@ -9,7 +8,13 @@ sudo apt-get install valgrind
 ```
 
 If you want to build the GTK+ example then you should also install gtkmm:
-
 ```bash
 sudo apt-get install gtkmm-3.0-dev
+```
+
+Once you have the correct packages you can clone the repository and build the library:
+```bash
+git clone https://github.com/RipcordSoftware/libjsapi.git
+cd libjsapi
+make
 ```
