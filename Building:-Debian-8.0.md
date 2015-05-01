@@ -1,9 +1,10 @@
 To build on Debian 8.0 you should run the following script:
 
 ```bash
-sudo apt-get install curl vim
+sudo apt-get install curl
 sudo apt-get install g++ make autoconf git
-sudo apt-get install ruby lcov
+sudo apt-get install ruby 
+sudo apt-get install lcov
 sudo apt-get install valgrind
 ```
 
