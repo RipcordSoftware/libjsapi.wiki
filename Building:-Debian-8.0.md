@@ -1,4 +1,4 @@
-To build on Debian 8.0 you should run the following script:
+To build on Debian 8.0 you should run the following script to install the required packages:
 ```bash
 sudo apt-get install curl
 sudo apt-get install g++ make autoconf git
