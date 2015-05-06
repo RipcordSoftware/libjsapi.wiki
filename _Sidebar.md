@@ -14,6 +14,8 @@ Getting Started
 
 Building
 
+>[[CentOS 7 |Building: CentOS 7]]
+
 >[[Debian 8.0 |Building: Debian 8.0]]
 
 >[[Ubuntu 15.0 |Building: Ubuntu 15.0]]
