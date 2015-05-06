@@ -30,3 +30,5 @@ Examples
 > [[DynamicObject|Example: DynamicObject]]
 
 > [[DynamicArray|Example: DynamicArray]]
+
+> [[Mandelbrot|Example: Mandelbrot]]
