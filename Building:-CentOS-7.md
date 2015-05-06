@@ -10,7 +10,7 @@ sudo yum -y install python-devel
 
 If you want to build the GTK+ example then you should also install gtkmm:
 ```bash
-sudo yum -y install gtkmm-3.0-devel
+sudo yum -y install gtkmm30-devel
 ```
 
 Once you have the correct packages you can clone the repository and build the library:
