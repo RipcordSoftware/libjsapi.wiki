@@ -5,6 +5,7 @@ sudo apt-get install g++ make autoconf git
 sudo apt-get install ruby 
 sudo apt-get install lcov
 sudo apt-get install valgrind
+sudo apt-get install python-dev
 ```
 
 If you want to build the GTK+ example then you should also install gtkmm:
