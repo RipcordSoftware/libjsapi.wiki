@@ -2,5 +2,5 @@ We liked [mandelbrot-set.com](http://mandelbrot-set.com/) so we thought we'd mak
 
 ![A JS generated Mandelbrot running under libjsapi](https://pbs.twimg.com/media/CEVOZlRWAAAt6-w.png:large)
 
-The example consists of `gtkmm` wrapper classes and the JavaScript source to draw the Mandelbrot. It is too complex to list the source here, however if you are brave you will find it here
+The example consists of `gtkmm` wrapper classes and the JavaScript source to draw the Mandelbrot. It is too complex to list the source here, however if you are brave you will find it 
 [here](https://github.com/RipcordSoftware/libjsapi/tree/master/src/testlibjsapi_gtkmm).
