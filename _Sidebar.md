@@ -16,7 +16,7 @@ Building
 
 >[[Debian 8.0 |Building: Debian 8.0]]
 
->[[Ubuntu 15.x |Building: Ubuntu 15.x]]
+>[[Ubuntu 15.0 |Building: Ubuntu 15.0]]
 
 Examples
 > [[Hello World|Example: Hello World]]
