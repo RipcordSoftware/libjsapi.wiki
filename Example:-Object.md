@@ -41,7 +41,7 @@ std::unordered_map<std::string, int> data = { /* your data here */ };
 rs::jsapi::Object::Create(
   /* ... */
   [&](const char* name, rs::jsapi::Value& value) {
-      value.set(data[name]);
+      value = data[name];
       return true;
   }
   /* ... */
