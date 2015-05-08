@@ -31,10 +31,7 @@ int main() {
             auto result = data.find(name);
             if (result != data.cend()) {
                 value = result->second;
-            } else {
-                value.setUndefined();
             }
-            return true;
         },
         nullptr,
         nullptr,
