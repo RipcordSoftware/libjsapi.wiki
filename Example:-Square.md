@@ -10,7 +10,7 @@ int main() {
     rs::jsapi::Global::DefineFunction(rt, "square",
         [](const std::vector<rs::jsapi::Value>& args, rs::jsapi::Value& result) {
             if (args.size() > 0) {
-                result = args[0].toNumber() * args[0].toNumber());
+                result = args[0].toNumber() * args[0].toNumber();
             }
         });
 
