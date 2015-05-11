@@ -6,22 +6,25 @@ The following example defines a function called `square` which squares the first
 int main() {
     rs::jsapi::Runtime rt;
 
-    // define a global function called echo which
-    // prints the first argument on stdout
-    rs::jsapi::Global::DefineFunction(rt, "echo",
-        [](const std::vector<rs::jsapi::Value>& args, rs::jsapi::Value& result) {
-            if (args.size() > 0) {
-                std::cout << args[0] << std::endl;
-            }
+    // define a function which squares the first argument and returns the result
+    rs::jsapi::Global::DefineFunction(rt, "square",
+        [](JSContext* cx, unsigned argc, JS::Value* vp) {
+            auto args = JS::CallArgsFromVp(argc, vp);
+            rs::jsapi::Value x(cx, args.get(0));
+            args.rval().setNumber(x.toNumber() * x.toNumber());
+            return true;
         });
 
-    // invoke echo passing a string
+    // call the function via JSAPI
     rs::jsapi::FunctionArguments args(rt);
-    args.Append("Hello world!!");
-    rt.Call("echo", args);
+    args.Append(5);
+    rs::jsapi::Value result(rt);
+    rt.Call("square", args, result);
+    std::cout << result << std::endl;
 
-    // call the function from JavaScript
-    rt.Evaluate("echo('lorem ipsum...');");
+    // call the function from JavaScript and return the result
+    rt.Evaluate("(function(){return square(9);})();", result);
+    std::cout << result << std::endl;
 
     return 0;
 }
