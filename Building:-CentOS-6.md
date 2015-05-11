@@ -3,7 +3,7 @@
 CentOS 6 has quite an old set of dependencies which must be updated before we can build `libjsapi`. First we must install GCC 4.4.7:
 
 ```bash
-sudo yum install gcc gcc-c++ make autoconf wget curl
+sudo yum install gcc gcc-c++ make autoconf wget curl git
 ```
 
 Now we need to install GCC 4.9.2:
