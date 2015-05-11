@@ -12,7 +12,6 @@ int main() {
             auto args = JS::CallArgsFromVp(argc, vp);
             rs::jsapi::Value x(cx, args.get(0));
             args.rval().setNumber(x.toNumber() * x.toNumber());
-            return true;
         });
 
     // call the function via JSAPI
