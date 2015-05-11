@@ -1,4 +1,4 @@
-** THIS GUIDE IS NOT FULLY TESTED, IT MAY WORK BUT YOU ARE ON YOUR UNTIL WE TEST IT OUT **
+** THIS GUIDE IS NOT FULLY TESTED, IT MAY WORK BUT YOU ARE ON YOUR OWN UNTIL WE TEST IT OUT **
 
 CentOS 6 has quite an old set of dependencies which must be updated before we can build `libjsapi`. First we must install GCC 4.4.7:
 
