@@ -35,3 +35,11 @@ git clone https://github.com/RipcordSoftware/libjsapi.git
 cd libjsapi
 make
 ```
+
+If the build process completes you can build the examples:
+```bash
+cd examples
+make
+export LD_LIBRARY_PATH=/usr/local/lib64
+./helloworld
+```
