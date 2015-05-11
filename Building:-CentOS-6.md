@@ -28,3 +28,10 @@ cd Python-2.7.6
 make
 sudo make altinstall
 ```
+
+Now you can clone and build `libjsapi`:
+```bash
+git clone https://github.com/RipcordSoftware/libjsapi.git
+cd libjsapi
+make
+```
