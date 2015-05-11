@@ -1,0 +1,1 @@
+To build `libjsapi` on Fedora 21 follow the guidelines on [[CentOS 7][Building: CentOS 7]].
