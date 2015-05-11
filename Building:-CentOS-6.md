@@ -17,3 +17,14 @@ cd gcc-4.9.2.tar.bz2
 make -j 4
 sudo make install
 ```
+
+Now we need Python 2.7:
+```bash
+sudo yum install zlib-devel bzip2-devel openssl-devel ncurses-devel sqlite-devel
+wget --no-check-certificate https://www.python.org/ftp/python/2.7.6/Python-2.7.6.tar.xz
+tar xf Python-2.7.6.tar.xz
+cd Python-2.7.6
+./configure --prefix=/usr/local
+make
+sudo make altinstall
+```
