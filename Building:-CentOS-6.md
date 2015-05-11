@@ -45,3 +45,5 @@ export LD_LIBRARY_PATH=/usr/local/lib64
 ```
 
 Since `libjsapi` is built with GCC 4.9.2 it depends on shared libraries not installed in your dynamic linker search path. You must therefore always set `LD_LIBRARY_PATH` before executing any application which links to `libjsapi` on a CentOS 6 system.
+
+The Mandelbrot example requires GTK+ 3.x which isn't available on CentOS 6.x, so you won't be able to run that example code on a CentOS 6 system.
