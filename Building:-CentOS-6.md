@@ -25,7 +25,7 @@ wget --no-check-certificate https://www.python.org/ftp/python/2.7.6/Python-2.7.6
 tar xf Python-2.7.6.tar.xz
 cd Python-2.7.6
 ./configure --prefix=/usr/local
-make
+make -j 4
 sudo make altinstall
 ```
 
