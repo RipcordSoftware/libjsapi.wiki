@@ -1,7 +1,7 @@
 To build on Debian 8.0 you should run the following script to install the required packages:
 ```bash
-sudo apt-get install curl
-sudo apt-get install g++ make autoconf git
+sudo apt-get install curl wget unzip bzip2
+sudo apt-get install g++ make autoconf libtool git
 sudo apt-get install ruby 
 sudo apt-get install lcov
 sudo apt-get install valgrind
