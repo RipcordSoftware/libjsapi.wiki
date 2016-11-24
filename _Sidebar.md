@@ -22,6 +22,8 @@ Building
 
 >[[Fedora 21 |Building: Fedora 21]]
 
+>[[Ubuntu 12.0 |Building: Ubuntu 12.0]]
+
 >[[Ubuntu 15.0 |Building: Ubuntu 15.0]]
 
 Examples
