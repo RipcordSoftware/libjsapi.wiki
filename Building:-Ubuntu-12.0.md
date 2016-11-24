@@ -1,7 +1,9 @@
+The compiler that ships with Ubuntu 12.0 is too old to build libjsapi. Update it as follows:
 ```bash
 sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 sudo apt-get update
 ```
+To build on Debian 8.0 you should run the following script to install the required packages:
 ```bash
 sudo apt-get install curl wget unzip bzip2 pkg-config zlib1g-dev
 sudo apt-get install make autoconf automake libtool git ccache
