@@ -10,3 +10,12 @@ sudo apt-get install make autoconf automake libtool git ccache
 sudo apt-get install autoconf2.13 
 sudo apt-get install gcc-4.9 g++-4.9
 ```
+Clone the repository into a suitable directory:
+```bash
+git clone --recursive https://github.com/RipcordSoftware/libjsapi.git
+```
+Now build:
+```
+cd libjsapi
+make
+```
