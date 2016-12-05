@@ -17,5 +17,5 @@ git clone --recursive https://github.com/RipcordSoftware/libjsapi.git
 Now build:
 ```
 cd libjsapi
-make
+make CC=gcc-4.9 CXX=g++-4.9
 ```
