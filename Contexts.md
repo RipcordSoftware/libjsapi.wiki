@@ -4,16 +4,14 @@ In this example we create two contexts and define global variables in each:
 ```c++
 #include "libjsapi.h"
 int main() {
-  rs::jsapi::Runtime rt;
+  rs::jsapi::Context cx1;
   
   // create a global variable in the default context
-  rt.Evaluate("var myVar = 'hello world';");
+  cx1.Evaluate("var myVar = 'hello world';");
 
   // create another global variable in another context
-  auto context = rt.NewContext();
-  context->Evaluate("var myVar = 'lorem ipsum';");
-
-  return 0;
+  rs::jsapi::Context cx2;
+  cx2.Evaluate("var myVar = 'lorem ipsum';");
 }
 ```
 The two `myVar` variables are completely separate, defined only within the scope of their own contexts. It is not possible to refer to a variable from a different context from JavaScript code.
