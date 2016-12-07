@@ -31,8 +31,8 @@ The `Evaluate` methods allow you to define objects, arrays, functions, numbers a
 
 Assuming we have a Runtime defined in our application then we can get a result from JavaScript in C++ by invoking:
 ```c++
-  rs::jsapi::Value result(rt);
-  rt.Evaluate("(function(){return 42;})()", result);
+  rs::jsapi::Value result(cx);
+  cx.Evaluate("(function(){return 42;})()", result);
 ```
 The value in `result` should be 42 once the script has executed:
 ```c++
@@ -40,18 +40,18 @@ The value in `result` should be 42 once the script has executed:
 ```
 And we can invoke a JavaScript function too:
 ```c++
-  rt.Evaluate("var myfunc = function() { return 42; }");
-  rs::jsapi::Value result(rt);
-  rt.Call("myfunc", result);
+  cx.Evaluate("var myfunc = function() { return 42; }");
+  rs::jsapi::Value result(cx);
+  cx.Call("myfunc", result);
   std::cout << result.toInt32() << std::endl;
 ```
 This example will yield the value 42 on stdout as before. However since we have defined a named function we can invoke it as many times as we want:
 ```c++
   int total = 0;
-  rt.Evaluate("var myfunc = function() { return 42; }");
-  rs::jsapi::Value result(rt);
+  cx.Evaluate("var myfunc = function() { return 42; }");
+  rs::jsapi::Value result(cx);
   for (int i = 0; i < 10; ++i) {
-    rt.Call("myfunc", result);
+    cx.Call("myfunc", result);
     total += result.toInt32();
   }
   std::cout << total << std::endl;
