@@ -1,12 +1,11 @@
 `libjsapi` is a C++ 11 library which aims to make it much easier to deal with the SpiderMonkey JSAPI.
 
-Currently `libjsapi` targets SpiderMonkey 38 *only*. Since JSAPI is a bit of a movable feast we have decided to
+Currently `libjsapi` targets SpiderMonkey 50 *only*. Since JSAPI is a bit of a movable feast we have decided to
 keep things simple by just targeting a single released version.
 
 It will help you greatly to understand JSAPI before you use `libjsapi` - but that is not a requirement. If you just want basic JS support in your application then you can probably get through with knowledge from the documentation here.
 
 To use `libjsapi` effectively you will need some understanding of the following concepts:
-* [[Runtimes|Runtimes]]
 * [[Contexts|Contexts]]
 * [[Scripts|Scripts]]
 * [[JS::Value, JS::Root&lt;T> and JS::Handle&lt;T>|JSAPI Types]]
