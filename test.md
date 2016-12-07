@@ -1,1 +1,0 @@
-<a href="https://www.youtube.com/watch?v=StTqXEQ2l-Y" rel="nofollow" title="Everything Is AWESOME"><img src="http://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg" alt="Everything Is AWESOME"></a>
