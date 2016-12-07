@@ -15,7 +15,7 @@ yum -y install gtkmm30-devel
 
 Once you have the correct packages you can clone the repository and build the library:
 ```bash
-git clone https://github.com/RipcordSoftware/libjsapi.git
+git clone --recursive https://github.com/RipcordSoftware/libjsapi.git
 cd libjsapi
 make
 ```
