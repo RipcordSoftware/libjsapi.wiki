@@ -19,10 +19,10 @@ The signature of `Object::Create` looks like:
 static bool Create(
         Context& cx, 
         std::initializer_list<const char*> properties,
-        GetCallback getter, 
-        SetCallback setter,
+        const GetCallback& getter, 
+        const SetCallback& setter,
         std::initializer_list<Function> functions,
-        FinalizeCallback finalizer,
+        const FinalizeCallback& finalizer,
         Value& obj);
 ```
 
