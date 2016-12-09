@@ -1,17 +1,21 @@
-A context is a scope within a SpiderMonkey runtime. When you create a `rs::jsapi::Runtime` you automatically get a default context in which to run your JavaScript code. If you don't need to run multiple instances of SpiderMonkey inside your application then you may never need to create a context directly.
+A context is a scope within a SpiderMonkey runtime. When you create a `rs::jsapi::Context` you get a context in which to run your JavaScript code. You can create many contexts within your application, each one is independent of the others.
 
 In this example we create two contexts and define global variables in each:
 ```c++
 #include "libjsapi.h"
 int main() {
-  rs::jsapi::Context cx1;
+  if (true) {
+      rs::jsapi::Context cx1;
   
-  // create a global variable in the default context
-  cx1.Evaluate("var myVar = 'hello world';");
+      // create a global variable in the default context
+      cx1.Evaluate("var myVar = 'hello world';");
+  }
 
   // create another global variable in another context
-  rs::jsapi::Context cx2;
-  cx2.Evaluate("var myVar = 'lorem ipsum';");
+  if (true) {
+      rs::jsapi::Context cx2;
+      cx2.Evaluate("var myVar = 'lorem ipsum';");
+  }
 }
 ```
 The two `myVar` variables are completely separate, defined only within the scope of their own contexts. It is not possible to refer to a variable from a different context from JavaScript code.
