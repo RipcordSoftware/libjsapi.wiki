@@ -1,7 +1,7 @@
 To build on CentOS 7 you should run the following script to install the required packages:
 ```bash
 yum -y install curl
-yum -y install gcc-c++ make autoconf git
+yum -y install gcc-c++ make autoconf autoconf213 git
 yum -y install ruby 
 yum -y install lcov
 yum -y install valgrind
