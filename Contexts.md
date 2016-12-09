@@ -22,6 +22,8 @@ The two `myVar` variables are completely separate, defined only within the scope
 
 If your application has more than one thread then you can create contexts within those threads and execute the JavaScript code in a thread-safe manner.
 
+Each Context is bound to your hosting application's thread for the lifetime of the context. Therefore you can't have more than one context instance per thread. Eagle eyed developers will have noticed the contexts are created inside `if () {}` blocks above.
+
 The `rs::jsapi::Context` class implements the following methods for executing JavaScript code:
 ```c++    
   bool Evaluate(const char* script);
