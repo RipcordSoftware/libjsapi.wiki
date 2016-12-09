@@ -16,7 +16,7 @@ curl ftp://ftp.mirrorservice.org/sites/sourceware.org/pub/gcc/releases/gcc-4.9.2
 tar xvfj gcc-4.9.2.tar.bz2
  
 cd gcc-4.9.2.tar.bz2
-./configure --disable-multilib --enable-languages=c,c++
+./configure --disable-multilib --enable-languages=c,c++ --program-suffix=-4.9
 make
 make install
 ```
