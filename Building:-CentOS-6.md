@@ -1,12 +1,15 @@
-** THIS GUIDE IS NOT FULLY TESTED, IT MAY WORK BUT YOU ARE ON YOUR OWN UNTIL WE TEST IT OUT **
-
 CentOS 6 has quite an old set of dependencies which must be updated before we can build `libjsapi`. First we must install GCC 4.4.7:
 
 ```bash
 sudo yum install gcc gcc-c++ make autoconf wget curl git
 ```
 
-Now we need to install GCC 4.9.2:
+Now add EPEL:
+```bash
+yum install epel-release
+```
+
+Now we need to build and install GCC 4.9.2:
 ```bash
 sudo yum install libmpc-devel mpfr-devel gmp-devel
 curl ftp://ftp.mirrorservice.org/sites/sourceware.org/pub/gcc/releases/gcc-4.9.2/gcc-4.9.2.tar.bz2 -O
