@@ -34,9 +34,9 @@ make altinstall
 
 Now you can clone and build `libjsapi`:
 ```bash
-git clone https://github.com/RipcordSoftware/libjsapi.git
+git clone --recursive https://github.com/RipcordSoftware/libjsapi.git
 cd libjsapi
-make
+make CC=gcc-4.9 CXX=g++-4.9
 ```
 
 If the build process completes you can build and run the examples:
