@@ -22,7 +22,7 @@ The two `myVar` variables are completely separate, defined only within the scope
 
 If your application has more than one thread then you can create contexts within those threads and execute the JavaScript code in a thread-safe manner.
 
-Both the `rs::jsapi::Runtime` and `rs::jsapi::Context` classes implement roughly the same interface for executing JavaScript code:
+The `rs::jsapi::Context` class implements the following methods for executing JavaScript code:
 ```c++    
   bool Evaluate(const char* script);
   bool Evaluate(const char* script, Value& result);
@@ -33,7 +33,7 @@ Both the `rs::jsapi::Runtime` and `rs::jsapi::Context` classes implement roughly
 ```
 The `Evaluate` methods allow you to define objects, arrays, functions, numbers and execute arbitrary JavaScript code. The `Call` methods are used to invoke JavaScript (or even native) functions from C++.
 
-Assuming we have a Runtime defined in our application then we can get a result from JavaScript in C++ by invoking:
+Assuming we have a `Context` defined in our application then we can get a result from JavaScript in C++ by invoking:
 ```c++
   rs::jsapi::Value result(cx);
   cx.Evaluate("(function(){return 42;})()", result);
