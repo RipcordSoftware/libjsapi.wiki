@@ -42,7 +42,7 @@ make CC=gcc-4.9 CXX=g++-4.9
 If the build process completes you can build and run the examples:
 ```bash
 cd examples
-make
+make CC=gcc-4.9 CXX=g++-4.9
 export LD_LIBRARY_PATH=/usr/local/lib64
 ./helloworld
 ```
