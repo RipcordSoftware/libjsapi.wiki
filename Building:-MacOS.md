@@ -17,3 +17,10 @@ brew install pkg-config
 brew tap homebrew/versions
 brew install autoconf213
 ```
+
+Clone the repository and build:
+```
+git clone --recursive https://github.com/RipcordSoftware/libjsapi.git
+cd libjsapi
+make
+```
