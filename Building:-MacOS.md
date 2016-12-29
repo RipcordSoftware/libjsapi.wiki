@@ -1,11 +1,11 @@
 This page is currently being updated. It may be incomplete or wrong.
 
-Install XCode and tools:
+Install Xcode and tools:
 ```
 xcode-select --install
 ```
 
-Now install Brew:
+Now install Homebrew:
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
