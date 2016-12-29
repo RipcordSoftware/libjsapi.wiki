@@ -1,5 +1,3 @@
-This page is currently being updated. It may be incomplete or wrong.
-
 Install Xcode and tools:
 ```
 xcode-select --install
@@ -10,7 +8,7 @@ Now install Homebrew:
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-Install tools we need to build:
+Ask brew to install tools we need:
 ```
 brew update
 brew install pkg-config
