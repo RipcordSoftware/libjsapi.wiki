@@ -9,3 +9,10 @@ Now install Brew:
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
+
+Install tools we need to build:
+```
+brew update
+brew tap homebrew/versions
+brew install autoconf213
+```
