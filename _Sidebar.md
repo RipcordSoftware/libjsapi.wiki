@@ -24,6 +24,8 @@ Building
 
 >[[Ubuntu 15.0 |Building: Ubuntu 15.0]]
 
+>[[MacOS |Building: MacOS]]
+
 Examples
 > [[Hello World|Example: Hello World]]
 
