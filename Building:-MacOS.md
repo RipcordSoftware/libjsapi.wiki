@@ -13,6 +13,7 @@ Now install Homebrew:
 Install tools we need to build:
 ```
 brew update
+brew install pkg-config
 brew tap homebrew/versions
 brew install autoconf213
 ```
